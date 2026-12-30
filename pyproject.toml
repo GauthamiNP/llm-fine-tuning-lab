@@ -1,0 +1,31 @@
+[project]
+name = "ftlab"
+version = "0.1.0"
+description = "Fine-tune a small Qwen model for structured extraction with LoRA/QLoRA, and measure the gain."
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.7"]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.46", "plotly>=6", "pandas>=2"]
+train = ["torch>=2.6", "transformers>=5", "peft>=0.18", "accelerate>=1.10", "pyyaml>=6"]
+qlora = ["bitsandbytes>=0.46"]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["UP042", "E501"]  # ruff format handles length; long prose strings are fine

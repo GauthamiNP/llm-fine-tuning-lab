@@ -1,0 +1,6 @@
+# What the dashboard needs. Streamlit Community Cloud installs this file.
+# For training and evaluation: pip install -e ".[train,dashboard,dev]"
+streamlit>=1.46
+plotly>=6
+pandas>=2
+pydantic>=2.7
