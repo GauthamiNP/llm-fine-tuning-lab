@@ -81,6 +81,11 @@ def test_fenced_json_counts_but_is_not_strict():
     assert s["exact"] and s["json"] and not s["strict_json"]
 
 
+def test_exact_match_ignoring_intent():
+    r = metrics.summarize([metrics.score_one(json.dumps({**GOLD, "intent": "suggest"}), GOLD)], resamples=20)
+    assert r["exact_match"] == 0 and r["exact_match_ignoring_intent"] == 1
+
+
 def test_field_statuses():
     s = metrics.score_one('{"intent":"inform","name":"Portal","esrb":"E","has_multiplayer":1}', GOLD)
     assert s["fields"] == {

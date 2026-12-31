@@ -1,0 +1,300 @@
+{"id": "GEM-viggo-test-1054", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"NBA 2K19\"}", "output_tokens": 24}
+{"id": "GEM-viggo-test-413", "raw": "{\"intent\":\"request\",\"name\":\"What's the hardest game on PlayStation\"}", "output_tokens": 16}
+{"id": "GEM-viggo-test-1028", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"available_on_steam\"}", "output_tokens": 15}
+{"id": "GEM-viggo-test-564", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"The Room\"}", "output_tokens": 19}
+{"id": "GEM-viggo-test-901", "raw": "{\"intent\":\"request\",\"name\":\"latest_game\",\"platforms\":[\"Steam\"]}", "output_tokens": 16}
+{"id": "GEM-viggo-test-644", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1033", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-650", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"player_perspective\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-626", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"developer\"}", "output_tokens": 11}
+{"id": "GEM-viggo-test-694", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-577", "raw": "{\"intent\":\"request_explanation\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 15}
+{"id": "GEM-viggo-test-139", "raw": "{\"intent\":\"request\",\"name\":\"Portal 2\",\"player_perspective\":[\"first person\"]}", "output_tokens": 19}
+{"id": "GEM-viggo-test-1008", "raw": "{\"intent\":\"request\",\"name\":\"really dramatic game\"}", "output_tokens": 12}
+{"id": "GEM-viggo-test-573", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_multiplayer\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-549", "raw": "{\"intent\":\"request\",\"name\":\"Rockstar North\",\"has_linux_release\":false}", "output_tokens": 18}
+{"id": "GEM-viggo-test-392", "raw": "{\"intent\":\"recommend\",\"name\":\"Far Cry 3\",\"genres\":[\"action-adventure\",\"shooter\"],\"platforms\":[\"PC\"]}", "output_tokens": 27}
+{"id": "GEM-viggo-test-462", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-31", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"Diablo II\"}", "output_tokens": 20}
+{"id": "GEM-viggo-test-860", "raw": "{\"intent\":\"request\",\"name\":\"long game\",\"specifier\":\"2018\"}", "output_tokens": 18}
+{"id": "GEM-viggo-test-299", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_mac_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-247", "raw": "{\"intent\":\"request\",\"name\":\"has_multiplayer\",\"platforms\":[\"Xbox\"]}", "output_tokens": 18}
+{"id": "GEM-viggo-test-1073", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-344", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Quantum Break\",\"has_linux_release\":true}", "output_tokens": 19}
+{"id": "GEM-viggo-test-481", "raw": "{\"intent\":\"request\",\"name\":\"Worms: Reloaded\",\"player_perspective\":[\"side view\"]}", "output_tokens": 22}
+{"id": "GEM-viggo-test-784", "raw": "{\"intent\":\"request\",\"specifier\":\"video games\",\"name\":\"none\",\"developer\":\"none\",\"release_year\":\"none\",\"genres\":[\"none\"],\"platforms\":[\"none\"],\"has_linux_release\":true}", "output_tokens": 39}
+{"id": "GEM-viggo-test-1080", "raw": "{\"intent\":\"request\",\"name\":\"None\",\"player_perspective\":[\"third person\"]}", "output_tokens": 17}
+{"id": "GEM-viggo-test-26", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-168", "raw": "{\"intent\":\"request\",\"name\":\"Slightly Mad Studios\",\"platforms\":[\"PC\"]}", "output_tokens": 18}
+{"id": "GEM-viggo-test-13", "raw": "{\"intent\":\"request\",\"name\":\"What do you think is the weirdest game you've ever played\"}", "output_tokens": 22}
+{"id": "GEM-viggo-test-134", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-613", "raw": "{\"intent\":\"request\",\"name\":\"F1 2014\",\"platforms\":[\"Xbox\"]}", "output_tokens": 22}
+{"id": "GEM-viggo-test-673", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-230", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-338", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"Grand Theft Auto V\"}", "output_tokens": 21}
+{"id": "GEM-viggo-test-727", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"RollerCoaster Tycoon\",\"has_linux_release\":true}", "output_tokens": 22}
+{"id": "GEM-viggo-test-878", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-372", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"Little Big Adventure\"}", "output_tokens": 20}
+{"id": "GEM-viggo-test-536", "raw": "{\"intent\":\"request_explanation\",\"name\":\"2014\",\"release_year\":2014}", "output_tokens": 23}
+{"id": "GEM-viggo-test-795", "raw": "{\"intent\":\"request\",\"name\":\"Portal 2\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 18}
+{"id": "GEM-viggo-test-787", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"BioShock\",\"player_perspective\":[\"first person\"]}", "output_tokens": 19}
+{"id": "GEM-viggo-test-467", "raw": "{\"intent\":\"request_explanation\",\"name\":\"multiplayer\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 19}
+{"id": "GEM-viggo-test-671", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-46", "raw": "{\"intent\":\"request\",\"name\":\"Ghost Games\",\"has_linux_release\":true}", "output_tokens": 17}
+{"id": "GEM-viggo-test-599", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"The Crew 2\"}", "output_tokens": 21}
+{"id": "GEM-viggo-test-685", "raw": "{\"intent\":\"request_explanation\",\"name\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-329", "raw": "{\"intent\":\"request\",\"specifier\":\"PC\"}", "output_tokens": 10}
+{"id": "GEM-viggo-test-565", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-752", "raw": "{\"intent\":\"request\",\"name\":\"F1 2014\",\"platforms\":[\"Xbox\"]}", "output_tokens": 22}
+{"id": "GEM-viggo-test-611", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-551", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-820", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-944", "raw": "{\"intent\":\"request\",\"name\":\"platforms\"}", "output_tokens": 11}
+{"id": "GEM-viggo-test-731", "raw": "{\"intent\":\"request\",\"name\":\"F1 2014\",\"platforms\":[\"PC\"]}", "output_tokens": 21}
+{"id": "GEM-viggo-test-531", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"FIFA 12\",\"has_linux_release\":true}", "output_tokens": 21}
+{"id": "GEM-viggo-test-925", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"Ori and the Blind Forest\"}", "output_tokens": 23}
+{"id": "GEM-viggo-test-117", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-394", "raw": "{\"intent\":\"request\",\"name\":\"CS:GO\"}", "output_tokens": 12}
+{"id": "GEM-viggo-test-450", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Dirt: Showdown\",\"esrb\":\"E10+\",\"has_multiplayer\":true}", "output_tokens": 29}
+{"id": "GEM-viggo-test-145", "raw": "{\"intent\":\"request\",\"name\":\"Days of Wonder\",\"platforms\":[\"PC\"]}", "output_tokens": 17}
+{"id": "GEM-viggo-test-78", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"SIE Santa Monica Studio\",\"has_linux_release\":true}", "output_tokens": 21}
+{"id": "GEM-viggo-test-851", "raw": "{\"intent\":\"request\",\"name\":\"most interesting multiplayer game\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-759", "raw": "{\"intent\":\"request\",\"name\":\"The Witcher 3: Wild Hunt\",\"platforms\":[\"Xbox\"]}", "output_tokens": 23}
+{"id": "GEM-viggo-test-101", "raw": "{\"intent\":\"request\",\"name\":\"F1 2014\",\"platforms\":[\"Xbox\"]}", "output_tokens": 22}
+{"id": "GEM-viggo-test-72", "raw": "{\"intent\":\"request_explanation\",\"name\":\"strategy simulation games\",\"player_perspective\":[\"bird view\"]}", "output_tokens": 21}
+{"id": "GEM-viggo-test-390", "raw": "{\"intent\":\"request\",\"name\":\"Need for Speed: The Run\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 21}
+{"id": "GEM-viggo-test-131", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"BioShock\",\"has_linux_release\":false}", "output_tokens": 18}
+{"id": "GEM-viggo-test-511", "raw": "{\"intent\":\"request_explanation\",\"name\":\"first person shooters\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-699", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Ninja Theory\",\"has_linux_release\":true}", "output_tokens": 19}
+{"id": "GEM-viggo-test-170", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"player_perspective\",\"value\":\"third person\"}", "output_tokens": 18}
+{"id": "GEM-viggo-test-506", "raw": "{\"intent\":\"request\",\"name\":\"single-player\",\"specifier\":\"rewarding\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 23}
+{"id": "GEM-viggo-test-422", "raw": "{\"intent\":\"request_explanation\",\"name\":\"PC turn-based strategy simulators\",\"platforms\":[\"PC\"]}", "output_tokens": 22}
+{"id": "GEM-viggo-test-962", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_mac_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1015", "raw": "{\"intent\":\"request\",\"name\":\"Tony Hawk's Pro Skater 3\",\"platforms\":[\"Xbox\"]}", "output_tokens": 23}
+{"id": "GEM-viggo-test-693", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"esrb\",\"value\":\"E\"}", "output_tokens": 16}
+{"id": "GEM-viggo-test-112", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Max Payne\",\"has_linux_release\":\"false\"}", "output_tokens": 18}
+{"id": "GEM-viggo-test-589", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Resident Evil 4\",\"esrb\":\"M\"}", "output_tokens": 20}
+{"id": "GEM-viggo-test-862", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-884", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-67", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"release_year\",\"value\":9999}", "output_tokens": 19}
+{"id": "GEM-viggo-test-742", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Mirror's Edge Catalyst\",\"has_linux_release\":true}", "output_tokens": 20}
+{"id": "GEM-viggo-test-958", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-359", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Quantum Break\",\"has_linux_release\":true}", "output_tokens": 19}
+{"id": "GEM-viggo-test-637", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-353", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-495", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-527", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-616", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-762", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-828", "raw": "{\"intent\":\"request_explanation\",\"requested_attribute\":\"has_mac_release\"}", "output_tokens": 15}
+{"id": "GEM-viggo-test-770", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Nightshade\",\"has_linux_release\":true}", "output_tokens": 18}
+{"id": "GEM-viggo-test-409", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"Life is Strange\"}", "output_tokens": 20}
+{"id": "GEM-viggo-test-911", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-522", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"Ancient Cities\"}", "output_tokens": 20}
+{"id": "GEM-viggo-test-243", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Little Big Adventure\",\"esrb\":\"T\",\"genres\":[\"action-adventure\"]}", "output_tokens": 24}
+{"id": "GEM-viggo-test-971", "raw": "{\"intent\":\"request\",\"name\":\"Stronghold 2\",\"platforms\":[\"2005\"]}", "output_tokens": 21}
+{"id": "GEM-viggo-test-426", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"MicroProse\",\"has_linux_release\":true}", "output_tokens": 19}
+{"id": "GEM-viggo-test-704", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-774", "raw": "{\"intent\":\"request\",\"name\":\"Crysis\",\"platforms\":[\"Xbox\"]}", "output_tokens": 18}
+{"id": "GEM-viggo-test-964", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-837", "raw": "{\"intent\":\"request\",\"name\":\"has_multiplayer\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 18}
+{"id": "GEM-viggo-test-433", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"The Elder Scrolls Online\"}", "output_tokens": 21}
+{"id": "GEM-viggo-test-765", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"Tomb Raider: The Angel of Darkness\"}", "output_tokens": 25}
+{"id": "GEM-viggo-test-374", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Neversoft Entertainment\",\"has_linux_release\":true}", "output_tokens": 20}
+{"id": "GEM-viggo-test-721", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-469", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-429", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Little Nightmares\",\"has_linux_release\":true}", "output_tokens": 19}
+{"id": "GEM-viggo-test-893", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"The Wolf Among Us\",\"has_linux_release\":false}", "output_tokens": 20}
+{"id": "GEM-viggo-test-11", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"M\",\"rating\":\"good\",\"player_perspective\":[\"first person\"]}", "output_tokens": 22}
+{"id": "GEM-viggo-test-228", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-262", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-320", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-188", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-156", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Warcraft III: Reign of Chaos\",\"has_linux_release\":true}", "output_tokens": 23}
+{"id": "GEM-viggo-test-602", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Tomb Raider: The Last Revelation\",\"has_linux_release\":true}", "output_tokens": 23}
+{"id": "GEM-viggo-test-252", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-149", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Max Payne\",\"has_linux_release\":\"false\"}", "output_tokens": 18}
+{"id": "GEM-viggo-test-182", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"false\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-690", "raw": "{\"intent\":\"request\",\"name\":\"The Crew 2\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 19}
+{"id": "GEM-viggo-test-355", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"player_perspective\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-142", "raw": "{\"intent\":\"request_explanation\",\"name\":\"F1 2014\",\"platforms\":[\"Xbox\"]}", "output_tokens": 24}
+{"id": "GEM-viggo-test-29", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-908", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"player_perspective\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-38", "raw": "{\"intent\":\"request\",\"name\":\"World of Warcraft\",\"developer\":\"Blizzard Entertainment\",\"release_year\":2004}", "output_tokens": 26}
+{"id": "GEM-viggo-test-335", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-274", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"The Wolf Among Us\",\"has_linux_release\":false}", "output_tokens": 20}
+{"id": "GEM-viggo-test-582", "raw": "{\"intent\":\"request\",\"name\":\"Stronghold 2\",\"platforms\":[\"Nintendo\"]}", "output_tokens": 18}
+{"id": "GEM-viggo-test-668", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"available_on_steam\"}", "output_tokens": 15}
+{"id": "GEM-viggo-test-833", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-99", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Slightly Mad Studios\",\"has_linux_release\":false}", "output_tokens": 20}
+{"id": "GEM-viggo-test-1068", "raw": "{\"intent\":\"request\",\"name\":\"Commandos: Behind Enemy Lines\",\"platforms\":[\"PC\"]}", "output_tokens": 20}
+{"id": "GEM-viggo-test-367", "raw": "{\"intent\":\"give_opinion\",\"name\":\"Guitar Hero: Smash Hits\",\"developer\":\"Beenox\",\"rating\":\"poor\"}", "output_tokens": 27}
+{"id": "GEM-viggo-test-43", "raw": "{\"intent\":\"request\",\"name\":\"has_multiplayer\",\"player_perspective\":[\"third person\"],\"specifier\":\"multiplayer\"}", "output_tokens": 24}
+{"id": "GEM-viggo-test-284", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Might & Magic: Heroes VI\",\"has_linux_release\":false}", "output_tokens": 23}
+{"id": "GEM-viggo-test-653", "raw": "{\"intent\":\"request\",\"name\":\"The Wolf Among Us\",\"player_perspective\":[\"third person\"]}", "output_tokens": 20}
+{"id": "GEM-viggo-test-60", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"The Last of Us\",\"esrb\":\"M\",\"rating\":\"excellent\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 30}
+{"id": "GEM-viggo-test-897", "raw": "{\"intent\":\"request\",\"name\":\"Tony Hawk's Pro Skater 3\",\"platforms\":[\"Xbox\"]}", "output_tokens": 23}
+{"id": "GEM-viggo-test-518", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-282", "raw": "{\"intent\":\"request\",\"name\":\"Need for Speed: Most Wanted\",\"platforms\":[\"Xbox\"]}", "output_tokens": 21}
+{"id": "GEM-viggo-test-938", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-609", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-500", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\",\"name\":\"A Way Out\"}", "output_tokens": 20}
+{"id": "GEM-viggo-test-465", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-327", "raw": "{\"intent\":\"request\",\"name\":\"Tom Clancy's Splinter Cell: Chaos Theory\",\"platforms\":[\"Steam\"]}", "output_tokens": 24}
+{"id": "GEM-viggo-test-62", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-258", "raw": "{\"intent\":\"request\",\"name\":\"The Wolf Among Us\",\"has_linux_release\":true}", "output_tokens": 19}
+{"id": "GEM-viggo-test-108", "raw": "{\"intent\":\"inform\",\"name\":\"Little Nightmares\",\"developer\":\"Tarsier Studios\",\"release_year\":2013,\"esrb\":\"M\",\"rating\":\"good\",\"genres\":[\"side view\"],\"player_perspective\":[\"third person\"],\"has_multiplayer\":false}", "output_tokens": 54}
+{"id": "GEM-viggo-test-222", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-84", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"false\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-238", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Half-Life 2\",\"has_linux_release\":\"false\"}", "output_tokens": 20}
+{"id": "GEM-viggo-test-497", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Max Payne\",\"has_linux_release\":\"false\"}", "output_tokens": 18}
+{"id": "GEM-viggo-test-294", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Dance Dance Revolution Universe 3\",\"has_linux_release\":false}", "output_tokens": 23}
+{"id": "GEM-viggo-test-178", "raw": "{\"intent\":\"request\",\"name\":\"Worms: Reloaded\",\"platforms\":[\"PC\"]}", "output_tokens": 20}
+{"id": "GEM-viggo-test-714", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"hack-and-slash\",\"player_perspective\":[\"third person\"]}", "output_tokens": 21}
+{"id": "GEM-viggo-test-8", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Super Bomberman\",\"has_linux_release\":false}", "output_tokens": 19}
+{"id": "GEM-viggo-test-1081", "raw": "{\"intent\":\"request\",\"name\":\"Uncharted 4: A Thief's End\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 24}
+{"id": "GEM-viggo-test-739", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"M\",\"release_year\":2013,\"esrb\":\"M\",\"platforms\":[\"Nintendo Switch\"]}", "output_tokens": 30}
+{"id": "GEM-viggo-test-553", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Small World 2\",\"has_linux_release\":true}", "output_tokens": 20}
+{"id": "GEM-viggo-test-405", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-634", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"action-adventure\",\"platforms\":[\"Xbox\"],\"genres\":[\"driving/racing\",\"fighting\",\"shooter\"]}", "output_tokens": 32}
+{"id": "GEM-viggo-test-804", "raw": "{\"intent\":\"request\",\"name\":\"Call of Duty: Advanced Warfare\",\"platforms\":[\"Steam\"]}", "output_tokens": 20}
+{"id": "GEM-viggo-test-197", "raw": "{\"intent\":\"give_opinion\",\"name\":\"Bus Driver\",\"developer\":\"SCS Software\",\"rating\":\"poor\"}", "output_tokens": 24}
+{"id": "GEM-viggo-test-525", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-1058", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1010", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-318", "raw": "{\"intent\":\"request\",\"name\":\"Rocket League\",\"platforms\":[\"Xbox\"]}", "output_tokens": 17}
+{"id": "GEM-viggo-test-430", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-267", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-805", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Small World 2\",\"has_linux_release\":false}", "output_tokens": 20}
+{"id": "GEM-viggo-test-75", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"esrb\",\"value\":\"T\"}", "output_tokens": 16}
+{"id": "GEM-viggo-test-951", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-215", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-990", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-655", "raw": "{\"intent\":\"request\",\"name\":\"Tomb Raider: The Angel of Darkness\",\"player_perspective\":[\"third person\"]}", "output_tokens": 24}
+{"id": "GEM-viggo-test-118", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-556", "raw": "{\"intent\":\"request_explanation\",\"name\":\"Mirror's Edge Catalyst\",\"genres\":[\"action-adventure\",\"fighting\"]}", "output_tokens": 24}
+{"id": "GEM-viggo-test-1076", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-479", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1071", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_multiplayer\",\"value\":\"false\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-766", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-203", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Transport Tycoon\",\"has_linux_release\":false}", "output_tokens": 19}
+{"id": "GEM-viggo-test-780", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1041", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-583", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Resident Evil 4\",\"has_linux_release\":false}", "output_tokens": 21}
+{"id": "GEM-viggo-test-702", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1052", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"esrb\",\"value\":\"T\"}", "output_tokens": 16}
+{"id": "GEM-viggo-test-797", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-891", "raw": "{\"intent\":\"request\",\"name\":\"The Crew 2\",\"platforms\":[\"PlayStation\",\"Xbox\",\"PC\"]}", "output_tokens": 24}
+{"id": "GEM-viggo-test-364", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Uncharted 4: A Thief's End\",\"has_linux_release\":true}", "output_tokens": 25}
+{"id": "GEM-viggo-test-312", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-1", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-18", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Might & Magic: Heroes VI\",\"has_linux_release\":false}", "output_tokens": 23}
+{"id": "GEM-viggo-test-871", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-1025", "raw": "{\"intent\":\"request\",\"name\":\"The Crew 2\",\"platforms\":[\"PlayStation\",\"Xbox\",\"PC\"],\"player_perspective\":[\"third person\"]}", "output_tokens": 31}
+{"id": "GEM-viggo-test-1046", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"player_perspective\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-223", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Bus Driver\",\"has_linux_release\":\"true\"}", "output_tokens": 18}
+{"id": "GEM-viggo-test-754", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-642", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"available_on_steam\"}", "output_tokens": 15}
+{"id": "GEM-viggo-test-185", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_multiplayer\",\"value\":\"true\",\"developer\":\"Fuse Games\",\"specifier\":\"pinball\"}", "output_tokens": 27}
+{"id": "GEM-viggo-test-109", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-839", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-86", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"esrb\",\"value\":\"M\"}", "output_tokens": 16}
+{"id": "GEM-viggo-test-1000", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-710", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-441", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-192", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-544", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-662", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-831", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-979", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-363", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Age of Wonders II: The Wizard's Throne\",\"has_linux_release\":true}", "output_tokens": 26}
+{"id": "GEM-viggo-test-913", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"false\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-632", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-126", "raw": "{\"intent\":\"request\",\"name\":\"Hitman 2\",\"platforms\":[\"Xbox\"],\"release_year\":2018}", "output_tokens": 27}
+{"id": "GEM-viggo-test-260", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-819", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Little Nightmares\",\"platforms\":[\"Nintendo\"]}", "output_tokens": 18}
+{"id": "GEM-viggo-test-576", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"player_perspective\",\"name\":\"Mass Effect 2\"}", "output_tokens": 20}
+{"id": "GEM-viggo-test-866", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-194", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Dance Dance Revolution Universe 3\",\"has_linux_release\":false}", "output_tokens": 23}
+{"id": "GEM-viggo-test-735", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-630", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Mafia\",\"has_linux_release\":true}", "output_tokens": 18}
+{"id": "GEM-viggo-test-815", "raw": "{\"intent\":\"confirm\",\"name\":\"Tomb Raider: The Last Revelation\",\"platforms\":[\"PlayStation\"],\"genres\":[\"action-adventure\",\"shooter\",\"puzzle\"]}", "output_tokens": 34}
+{"id": "GEM-viggo-test-1038", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Core Design\",\"has_linux_release\":true}", "output_tokens": 18}
+{"id": "GEM-viggo-test-974", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Football Manager 2015\",\"has_linux_release\":true}", "output_tokens": 23}
+{"id": "GEM-viggo-test-79", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"The Room\",\"has_linux_release\":true}", "output_tokens": 18}
+{"id": "GEM-viggo-test-212", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1014", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Commandos: Behind Enemy Lines\",\"esrb\":\"T\",\"player_perspective\":[\"third person\"]}", "output_tokens": 28}
+{"id": "GEM-viggo-test-236", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"The Witcher 3: Wild Hunt\",\"has_linux_release\":true}", "output_tokens": 24}
+{"id": "GEM-viggo-test-270", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1019", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"World of Warcraft\",\"has_linux_release\":\"true\"}", "output_tokens": 19}
+{"id": "GEM-viggo-test-138", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-849", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"player_perspective\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-50", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-24", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_mac_release\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-813", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Max Payne\",\"has_linux_release\":\"false\"}", "output_tokens": 18}
+{"id": "GEM-viggo-test-888", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_mac_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-489", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-678", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-476", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Quantum Break\",\"has_linux_release\":\"true\"}", "output_tokens": 19}
+{"id": "GEM-viggo-test-747", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-348", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Psyonix\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 19}
+{"id": "GEM-viggo-test-93", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"esrb\",\"name\":\"Little Nightmares\"}", "output_tokens": 19}
+{"id": "GEM-viggo-test-920", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"esrb\",\"value\":\"M\",\"player_perspective\":[\"third person\"]}", "output_tokens": 23}
+{"id": "GEM-viggo-test-419", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-967", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Tomb Raider: The Last Revelation\",\"has_linux_release\":true}", "output_tokens": 23}
+{"id": "GEM-viggo-test-41", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-679", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-874", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-454", "raw": "{\"intent\":\"request\",\"name\":\"Portal 2\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 18}
+{"id": "GEM-viggo-test-956", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"The Forest of Doom\",\"has_linux_release\":true}", "output_tokens": 20}
+{"id": "GEM-viggo-test-444", "raw": "{\"intent\":\"recommend\",\"name\":\"Horizon: Zero Dawn\",\"genres\":[\"action-adventure\",\"role-playing\",\"shooter\"],\"platforms\":[\"PlayStation\"],\"player_perspective\":[\"third person\"]}", "output_tokens": 39}
+{"id": "GEM-viggo-test-301", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"false\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-992", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-516", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-940", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-279", "raw": "{\"intent\":\"request\",\"name\":\"Worms: Reloaded\",\"platforms\":[\"Xbox\"],\"player_perspective\":[\"side view\"],\"genres\":[\"action\",\"strategy\",\"platformer\"],\"has_multiplayer\":true,\"release_year\":2010,\"esrb\":\"E10+\"}", "output_tokens": 59}
+{"id": "GEM-viggo-test-1062", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-273", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-707", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-800", "raw": "{\"intent\":\"request\",\"name\":\"Rocket League\",\"platforms\":[\"PlayStation\"]}", "output_tokens": 17}
+{"id": "GEM-viggo-test-750", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-323", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Final Fantasy VII\",\"has_linux_release\":false,\"has_mac_release\":false}", "output_tokens": 25}
+{"id": "GEM-viggo-test-1023", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-954", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-234", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1044", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-160", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Lara Croft and the Temple of Osiris\",\"has_linux_release\":false}", "output_tokens": 26}
+{"id": "GEM-viggo-test-508", "raw": "{\"intent\":\"request\",\"name\":\"The Room\",\"platforms\":[\"Linux\"]}", "output_tokens": 16}
+{"id": "GEM-viggo-test-904", "raw": "{\"intent\":\"request_attribute\",\"name\":\"has_linux_release\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-492", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-622", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Tomb Raider: The Angel of Darkness\",\"esrb\":\"T\",\"player_perspective\":[\"third person\"]}", "output_tokens": 30}
+{"id": "GEM-viggo-test-984", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"The Vanishing of Ethan Carter\",\"has_linux_release\":false}", "output_tokens": 22}
+{"id": "GEM-viggo-test-176", "raw": "{\"intent\":\"give_opinion\",\"name\":\"Guitar Hero: Smash Hits\",\"rating\":\"poor\",\"player_perspective\":\"first person\"}", "output_tokens": 29}
+{"id": "GEM-viggo-test-90", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"false\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-1005", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-485", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-998", "raw": "{\"intent\":\"confirm\",\"name\":\"God of War\",\"developer\":\"SIE Santa Monica Studio\",\"release_year\":2018,\"esrb\":\"M\",\"genres\":[\"action-adventure\",\"platformer\",\"role-playing\"],\"player_perspective\":[\"third person\"],\"has_multiplayer\":false}", "output_tokens": 58}
+{"id": "GEM-viggo-test-916", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-34", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Silent Hill 2\",\"has_linux_release\":true}", "output_tokens": 21}
+{"id": "GEM-viggo-test-985", "raw": "{\"intent\":\"request\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 13}
+{"id": "GEM-viggo-test-401", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-647", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Dirt: Showdown\",\"esrb\":\"E 10+\",\"release_year\":2012}", "output_tokens": 32}
+{"id": "GEM-viggo-test-52", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-417", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"false\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-122", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_mac_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-978", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-1064", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"true\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-157", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Grand Theft Auto V\",\"has_linux_release\":true}", "output_tokens": 20}
+{"id": "GEM-viggo-test-594", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-841", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"false\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-406", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-246", "raw": "{\"intent\":\"recommend\",\"name\":\"MotorStorm: Apocalypse\",\"developer\":\"Evolution Studios\",\"release_year\":2011,\"platforms\":[\"PlayStation\"],\"has_multiplayer\":true}", "output_tokens": 39}
+{"id": "GEM-viggo-test-296", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"player_perspective\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-332", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-619", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"has_linux_release\",\"value\":\"false\"}", "output_tokens": 17}
+{"id": "GEM-viggo-test-383", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-858", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-208", "raw": "{\"intent\":\"verify_attribute\",\"name\":\"Hellblade: Senua's Sacrifice\",\"has_linux_release\":false}", "output_tokens": 25}
+{"id": "GEM-viggo-test-542", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_linux_release\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-682", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}
+{"id": "GEM-viggo-test-65", "raw": "{\"intent\":\"request_attribute\",\"requested_attribute\":\"has_multiplayer\"}", "output_tokens": 14}

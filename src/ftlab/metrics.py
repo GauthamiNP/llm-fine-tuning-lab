@@ -106,6 +106,10 @@ def _headline(scores: list[dict]) -> dict[str, float]:
     overall = _prf(counts)
     return {
         "exact_match": sum(s["exact"] for s in scores) / n,
+        "exact_match_ignoring_intent": sum(
+            s["json"] and all(v == "correct" for f, v in s["fields"].items() if f != "intent") for s in scores
+        )
+        / n,
         "field_f1": overall["f1"],
         "field_precision": overall["precision"],
         "field_recall": overall["recall"],

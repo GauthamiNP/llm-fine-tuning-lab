@@ -1,0 +1,156 @@
+{
+ "hardware": "Intel(R) Xeon(R) Processor @ 2.30GHz, 4 threads",
+ "dtype": "bfloat16",
+ "runs": [
+  {
+   "seconds": 1.740869341999769,
+   "prompt_tokens": 680,
+   "output_tokens": 28
+  },
+  {
+   "seconds": 1.3930031540003256,
+   "prompt_tokens": 674,
+   "output_tokens": 21
+  },
+  {
+   "seconds": 1.653281472999879,
+   "prompt_tokens": 684,
+   "output_tokens": 25
+  },
+  {
+   "seconds": 1.9346483770000305,
+   "prompt_tokens": 672,
+   "output_tokens": 31
+  },
+  {
+   "seconds": 2.184709756000302,
+   "prompt_tokens": 671,
+   "output_tokens": 34
+  },
+  {
+   "seconds": 1.27653976900001,
+   "prompt_tokens": 658,
+   "output_tokens": 16
+  },
+  {
+   "seconds": 1.4475848269999005,
+   "prompt_tokens": 670,
+   "output_tokens": 21
+  },
+  {
+   "seconds": 2.0053356129997155,
+   "prompt_tokens": 674,
+   "output_tokens": 34
+  },
+  {
+   "seconds": 2.5734553889997187,
+   "prompt_tokens": 671,
+   "output_tokens": 46
+  },
+  {
+   "seconds": 2.4843612929998926,
+   "prompt_tokens": 708,
+   "output_tokens": 42
+  },
+  {
+   "seconds": 3.596096923999994,
+   "prompt_tokens": 678,
+   "output_tokens": 37
+  },
+  {
+   "seconds": 1.1668891000003896,
+   "prompt_tokens": 668,
+   "output_tokens": 17
+  },
+  {
+   "seconds": 1.56948533700006,
+   "prompt_tokens": 672,
+   "output_tokens": 26
+  },
+  {
+   "seconds": 2.6399067160000413,
+   "prompt_tokens": 673,
+   "output_tokens": 47
+  },
+  {
+   "seconds": 3.370153367999592,
+   "prompt_tokens": 697,
+   "output_tokens": 61
+  },
+  {
+   "seconds": 2.7500319010000567,
+   "prompt_tokens": 658,
+   "output_tokens": 48
+  },
+  {
+   "seconds": 3.2542485300000408,
+   "prompt_tokens": 676,
+   "output_tokens": 32
+  },
+  {
+   "seconds": 4.174932848000026,
+   "prompt_tokens": 689,
+   "output_tokens": 43
+  },
+  {
+   "seconds": 2.113929823000035,
+   "prompt_tokens": 660,
+   "output_tokens": 17
+  },
+  {
+   "seconds": 3.3726957019998736,
+   "prompt_tokens": 671,
+   "output_tokens": 33
+  },
+  {
+   "seconds": 3.200846224000088,
+   "prompt_tokens": 686,
+   "output_tokens": 31
+  },
+  {
+   "seconds": 5.441421627000182,
+   "prompt_tokens": 706,
+   "output_tokens": 58
+  },
+  {
+   "seconds": 3.9145498719999523,
+   "prompt_tokens": 660,
+   "output_tokens": 41
+  },
+  {
+   "seconds": 1.976518765000037,
+   "prompt_tokens": 674,
+   "output_tokens": 18
+  },
+  {
+   "seconds": 2.0951360069998373,
+   "prompt_tokens": 668,
+   "output_tokens": 20
+  },
+  {
+   "seconds": 3.6013503610001862,
+   "prompt_tokens": 684,
+   "output_tokens": 57
+  },
+  {
+   "seconds": 1.4859316870001749,
+   "prompt_tokens": 673,
+   "output_tokens": 24
+  },
+  {
+   "seconds": 2.254836259000058,
+   "prompt_tokens": 684,
+   "output_tokens": 39
+  },
+  {
+   "seconds": 4.116035272999852,
+   "prompt_tokens": 687,
+   "output_tokens": 73
+  },
+  {
+   "seconds": 5.282048204000148,
+   "prompt_tokens": 720,
+   "output_tokens": 58
+  }
+ ]
+}

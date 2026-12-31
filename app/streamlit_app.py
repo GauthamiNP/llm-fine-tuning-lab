@@ -67,8 +67,12 @@ def style(fig: go.Figure, height: int, percent_axis: str | None = None) -> go.Fi
         barcornerradius=4,
         hoverlabel=dict(font_size=13),
     )
-    fig.update_xaxes(gridcolor=GRID, zeroline=False, tickfont_color=MUTED, title_font_color=MUTED)
-    fig.update_yaxes(gridcolor=GRID, zeroline=False, tickfont_color=MUTED, title_font_color=MUTED)
+    fig.update_xaxes(
+        gridcolor=GRID, zeroline=False, automargin=True, tickfont_color=MUTED, title_font_color=MUTED
+    )
+    fig.update_yaxes(
+        gridcolor=GRID, zeroline=False, automargin=True, tickfont_color=MUTED, title_font_color=MUTED
+    )
     if percent_axis:
         axis = dict(range=[0, 1.08], tickformat=".0%", tickvals=[0, 0.25, 0.5, 0.75, 1])
         fig.update_layout({f"{percent_axis}axis": axis})
@@ -131,16 +135,21 @@ with overview:
             hovertemplate="%{x}: %{y:.1%}<br>95% interval %{customdata[0]:.1%} to %{customdata[1]:.1%}"
             f"<extra>{system['label']}</extra>",
         )
-    show(style(fig, 380, "y"))
+    fig = style(fig, 380, "y")
+    fig.update_xaxes(showgrid=False, tickfont_color=INK)
+    show(fig)
+    more = {**HEADLINES, "exact_match_ignoring_intent": "Exact match, ignoring intent"}
     table = pd.DataFrame(
-        {s["label"]: {name: f"{s[m]:.1%}" for m, name in HEADLINES.items()} for s in systems.values()}
+        {s["label"]: {name: f"{s[m]:.1%}" for m, name in more.items()} for s in systems.values()}
     )
     st.dataframe(table, width="stretch")
     st.markdown(
         "**Exact match**: every field right, nothing missing, nothing invented. "
         "**Field F1**: balance of precision and recall over individual fields. "
         "**Schema compliance**: the output passes Pydantic validation. "
-        "Thin lines are 95% bootstrap intervals."
+        "Thin lines are 95% bootstrap intervals.\n\n"
+        "The intent labels follow the dataset's own conventions, which the base model can only pick up from "
+        "examples in its prompt. The last row leaves intent out, so it compares the extraction alone."
     )
 
     st.subheader("Games it never saw in training")
@@ -195,6 +204,7 @@ with fields:
         )
     fig = style(fig, 560, "x")
     fig.update_xaxes(range=[-0.03, 1.03])
+    fig.update_yaxes(showgrid=False, tickfont_color=INK, ticksuffix="  ")
     show(fig)
     st.markdown("**What goes wrong in each field**")
     choice = st.selectbox(
@@ -205,7 +215,7 @@ with fields:
             [
                 {
                     "Field": f,
-                    "F1": p["f1"],
+                    "F1": 100 * p["f1"],
                     "Correct": p["correct"],
                     "Wrong value": p["wrong"],
                     "Missing": p["missing"],
@@ -214,7 +224,7 @@ with fields:
                 for f, p in systems[choice]["per_field"].items()
             ]
         ),
-        column_config={"F1": st.column_config.NumberColumn(format="percent")},
+        column_config={"F1": st.column_config.NumberColumn(format="%.1f%%")},
         hide_index=True,
         width="stretch",
     )
@@ -299,7 +309,7 @@ with latency_tab:
             showlegend=False,
         )
     fig = style(fig, 200)
-    fig.update_yaxes(autorange="reversed")
+    fig.update_yaxes(autorange="reversed", showgrid=False, tickfont_color=INK, ticksuffix="  ")
     fig.update_xaxes(
         title="Median seconds per message", range=[0, 1.15 * max(s["p50_seconds"] for s in lat.values())]
     )
@@ -341,7 +351,7 @@ with training_tab:
     fig = style(fig, 360)
     fig.update_layout(hovermode="x unified")
     fig.update_xaxes(title="Optimizer step")
-    fig.update_yaxes(title="Loss (log scale)", type="log")
+    fig.update_yaxes(title="Loss (log scale)", type="log", tickvals=[0.01, 0.03, 0.1, 0.3, 1])
     show(fig)
     details = {
         "Base model": cfg["model"],

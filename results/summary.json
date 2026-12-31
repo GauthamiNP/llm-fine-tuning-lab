@@ -1,0 +1,1000 @@
+{
+ "systems": {
+  "base": {
+   "label": "Base, zero-shot",
+   "n": 300,
+   "exact_match": 0.0,
+   "exact_match_ignoring_intent": 0.0,
+   "field_f1": 0.29760403530895335,
+   "field_precision": 0.20131611016329515,
+   "field_recall": 0.5704419889502762,
+   "schema_compliance": 0.0,
+   "json_valid": 0.9666666666666667,
+   "json_strict": 0.9666666666666667,
+   "intent_accuracy": 0.0,
+   "ci95": {
+    "exact_match": [
+     0.0,
+     0.0
+    ],
+    "exact_match_ignoring_intent": [
+     0.0,
+     0.0
+    ],
+    "field_f1": [
+     0.28392633649204363,
+     0.31353665061530234
+    ],
+    "field_precision": [
+     0.1901216182675602,
+     0.2139673105497771
+    ],
+    "field_recall": [
+     0.547287899860918,
+     0.594031922276197
+    ],
+    "schema_compliance": [
+     0.0,
+     0.0
+    ],
+    "json_valid": [
+     0.9466666666666667,
+     0.9866666666666667
+    ],
+    "json_strict": [
+     0.9466666666666667,
+     0.9866666666666667
+    ],
+    "intent_accuracy": [
+     0.0,
+     0.0
+    ]
+   },
+   "per_field": {
+    "intent": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 300,
+     "correct": 0,
+     "wrong": 0,
+     "missing": 300,
+     "extra": 0
+    },
+    "name": {
+     "precision": 0.8137931034482758,
+     "recall": 0.9516129032258065,
+     "f1": 0.8773234200743495,
+     "support": 248,
+     "correct": 236,
+     "wrong": 5,
+     "missing": 7,
+     "extra": 49
+    },
+    "developer": {
+     "precision": 0.2517241379310345,
+     "recall": 0.9125,
+     "f1": 0.39459459459459456,
+     "support": 80,
+     "correct": 73,
+     "wrong": 1,
+     "missing": 6,
+     "extra": 216
+    },
+    "release_year": {
+     "precision": 0.2689655172413793,
+     "recall": 0.9285714285714286,
+     "f1": 0.4171122994652406,
+     "support": 84,
+     "correct": 78,
+     "wrong": 1,
+     "missing": 5,
+     "extra": 211
+    },
+    "exp_release_date": {
+     "precision": 0.02120141342756184,
+     "recall": 1.0,
+     "f1": 0.041522491349480974,
+     "support": 6,
+     "correct": 6,
+     "wrong": 0,
+     "missing": 0,
+     "extra": 277
+    },
+    "esrb": {
+     "precision": 0.14482758620689656,
+     "recall": 0.8571428571428571,
+     "f1": 0.24778761061946905,
+     "support": 49,
+     "correct": 42,
+     "wrong": 6,
+     "missing": 1,
+     "extra": 242
+    },
+    "rating": {
+     "precision": 0.2579505300353357,
+     "recall": 0.48344370860927155,
+     "f1": 0.33640552995391704,
+     "support": 151,
+     "correct": 73,
+     "wrong": 67,
+     "missing": 11,
+     "extra": 143
+    },
+    "genres": {
+     "precision": 0.07692307692307693,
+     "recall": 0.1317365269461078,
+     "f1": 0.09713024282560707,
+     "support": 167,
+     "correct": 22,
+     "wrong": 141,
+     "missing": 4,
+     "extra": 123
+    },
+    "player_perspective": {
+     "precision": 0.2801418439716312,
+     "recall": 0.8494623655913979,
+     "f1": 0.42133333333333334,
+     "support": 93,
+     "correct": 79,
+     "wrong": 10,
+     "missing": 4,
+     "extra": 193
+    },
+    "platforms": {
+     "precision": 0.20701754385964913,
+     "recall": 0.7195121951219512,
+     "f1": 0.3215258855585831,
+     "support": 82,
+     "correct": 59,
+     "wrong": 21,
+     "missing": 2,
+     "extra": 205
+    },
+    "has_multiplayer": {
+     "precision": 0.23448275862068965,
+     "recall": 0.9315068493150684,
+     "f1": 0.37465564738292007,
+     "support": 73,
+     "correct": 68,
+     "wrong": 1,
+     "missing": 4,
+     "extra": 221
+    },
+    "available_on_steam": {
+     "precision": 0.1103448275862069,
+     "recall": 0.9696969696969697,
+     "f1": 0.19814241486068113,
+     "support": 33,
+     "correct": 32,
+     "wrong": 1,
+     "missing": 0,
+     "extra": 257
+    },
+    "has_linux_release": {
+     "precision": 0.1,
+     "recall": 0.9666666666666667,
+     "f1": 0.18125000000000002,
+     "support": 30,
+     "correct": 29,
+     "wrong": 1,
+     "missing": 0,
+     "extra": 260
+    },
+    "has_mac_release": {
+     "precision": 0.0896551724137931,
+     "recall": 0.9285714285714286,
+     "f1": 0.16352201257861637,
+     "support": 28,
+     "correct": 26,
+     "wrong": 2,
+     "missing": 0,
+     "extra": 262
+    },
+    "specifier": {
+     "precision": 0.0037313432835820895,
+     "recall": 0.05555555555555555,
+     "f1": 0.006993006993006993,
+     "support": 18,
+     "correct": 1,
+     "wrong": 16,
+     "missing": 1,
+     "extra": 251
+    },
+    "requested_attribute": {
+     "precision": 0.020833333333333332,
+     "recall": 0.3333333333333333,
+     "f1": 0.0392156862745098,
+     "support": 6,
+     "correct": 2,
+     "wrong": 1,
+     "missing": 3,
+     "extra": 93
+    }
+   },
+   "schema_errors": {
+    "intent: missing": 290,
+    "genres: enum": 16,
+    "platforms: enum": 14,
+    "not JSON": 10,
+    "release_year: greater_than_equal": 6,
+    "rating: enum": 5,
+    "player_perspective: enum": 4,
+    "esrb: enum": 3
+   },
+   "by_game": {
+    "seen": {
+     "n": 231,
+     "exact_match": 0.0,
+     "exact_match_ignoring_intent": 0.0,
+     "field_f1": 0.2883522727272727,
+     "field_precision": 0.1938872970391595,
+     "field_recall": 0.5623268698060941,
+     "schema_compliance": 0.0,
+     "json_valid": 0.961038961038961,
+     "json_strict": 0.961038961038961,
+     "intent_accuracy": 0.0,
+     "ci95": {
+      "exact_match": [
+       0.0,
+       0.0
+      ],
+      "exact_match_ignoring_intent": [
+       0.0,
+       0.0
+      ],
+      "field_f1": [
+       0.27020506634499397,
+       0.3062851782363977
+      ],
+      "field_precision": [
+       0.1797752808988764,
+       0.2075531577277055
+      ],
+      "field_recall": [
+       0.5364238410596026,
+       0.5898617511520737
+      ],
+      "schema_compliance": [
+       0.0,
+       0.0
+      ],
+      "json_valid": [
+       0.935064935064935,
+       0.9826839826839827
+      ],
+      "json_strict": [
+       0.935064935064935,
+       0.9826839826839827
+      ],
+      "intent_accuracy": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "unseen": {
+     "n": 69,
+     "exact_match": 0.0,
+     "exact_match_ignoring_intent": 0.0,
+     "field_f1": 0.3270535041446873,
+     "field_precision": 0.22557172557172558,
+     "field_recall": 0.5945205479452055,
+     "schema_compliance": 0.0,
+     "json_valid": 0.9855072463768116,
+     "json_strict": 0.9855072463768116,
+     "intent_accuracy": 0.0,
+     "ci95": {
+      "exact_match": [
+       0.0,
+       0.0
+      ],
+      "exact_match_ignoring_intent": [
+       0.0,
+       0.0
+      ],
+      "field_f1": [
+       0.2979373567608862,
+       0.3596168017686072
+      ],
+      "field_precision": [
+       0.20189274447949526,
+       0.25257731958762886
+      ],
+      "field_recall": [
+       0.5506849315068493,
+       0.6339522546419099
+      ],
+      "schema_compliance": [
+       0.0,
+       0.0
+      ],
+      "json_valid": [
+       0.9565217391304348,
+       1.0
+      ],
+      "json_strict": [
+       0.9565217391304348,
+       1.0
+      ],
+      "intent_accuracy": [
+       0.0,
+       0.0
+      ]
+     }
+    }
+   },
+   "latency": {
+    "hardware": "Intel(R) Xeon(R) Processor @ 2.30GHz, 4 threads",
+    "dtype": "bfloat16",
+    "n": 30,
+    "p50_seconds": 7.780532135500152,
+    "p95_seconds": 13.060322929699849,
+    "mean_prompt_tokens": 360.2,
+    "mean_output_tokens": 177.56666666666666,
+    "output_tokens_per_second": 20.225141898269445
+   }
+  },
+  "few_shot": {
+   "label": "Base, 5-shot",
+   "n": 300,
+   "exact_match": 0.0033333333333333335,
+   "exact_match_ignoring_intent": 0.043333333333333335,
+   "field_f1": 0.46343130553656864,
+   "field_precision": 0.4587280108254398,
+   "field_recall": 0.468232044198895,
+   "schema_compliance": 0.8033333333333333,
+   "json_valid": 1.0,
+   "json_strict": 1.0,
+   "intent_accuracy": 0.13333333333333333,
+   "ci95": {
+    "exact_match": [
+     0.0,
+     0.01
+    ],
+    "exact_match_ignoring_intent": [
+     0.023333333333333334,
+     0.06333333333333334
+    ],
+    "field_f1": [
+     0.442341395022783,
+     0.48548992830317517
+    ],
+    "field_precision": [
+     0.43724420190995905,
+     0.48177601060304837
+    ],
+    "field_recall": [
+     0.4462924462924463,
+     0.4902370990237099
+    ],
+    "schema_compliance": [
+     0.7566666666666667,
+     0.8466666666666667
+    ],
+    "json_valid": [
+     1.0,
+     1.0
+    ],
+    "json_strict": [
+     1.0,
+     1.0
+    ],
+    "intent_accuracy": [
+     0.09333333333333334,
+     0.17333333333333334
+    ]
+   },
+   "per_field": {
+    "intent": {
+     "precision": 0.13333333333333333,
+     "recall": 0.13333333333333333,
+     "f1": 0.13333333333333333,
+     "support": 300,
+     "correct": 40,
+     "wrong": 260,
+     "missing": 0,
+     "extra": 0
+    },
+    "name": {
+     "precision": 0.8235294117647058,
+     "recall": 0.9596774193548387,
+     "f1": 0.8864059590316573,
+     "support": 248,
+     "correct": 238,
+     "wrong": 9,
+     "missing": 1,
+     "extra": 42
+    },
+    "developer": {
+     "precision": 0.35911602209944754,
+     "recall": 0.8125,
+     "f1": 0.49808429118773945,
+     "support": 80,
+     "correct": 65,
+     "wrong": 1,
+     "missing": 14,
+     "extra": 115
+    },
+    "release_year": {
+     "precision": 0.5615384615384615,
+     "recall": 0.8690476190476191,
+     "f1": 0.6822429906542056,
+     "support": 84,
+     "correct": 73,
+     "wrong": 0,
+     "missing": 11,
+     "extra": 57
+    },
+    "exp_release_date": {
+     "precision": 1.0,
+     "recall": 0.16666666666666666,
+     "f1": 0.2857142857142857,
+     "support": 6,
+     "correct": 1,
+     "wrong": 0,
+     "missing": 5,
+     "extra": 0
+    },
+    "esrb": {
+     "precision": 0.609375,
+     "recall": 0.7959183673469388,
+     "f1": 0.6902654867256638,
+     "support": 49,
+     "correct": 39,
+     "wrong": 4,
+     "missing": 6,
+     "extra": 21
+    },
+    "rating": {
+     "precision": 0.5897435897435898,
+     "recall": 0.152317880794702,
+     "f1": 0.24210526315789474,
+     "support": 151,
+     "correct": 23,
+     "wrong": 10,
+     "missing": 118,
+     "extra": 6
+    },
+    "genres": {
+     "precision": 0.28735632183908044,
+     "recall": 0.1497005988023952,
+     "f1": 0.19685039370078738,
+     "support": 167,
+     "correct": 25,
+     "wrong": 53,
+     "missing": 89,
+     "extra": 9
+    },
+    "player_perspective": {
+     "precision": 0.46,
+     "recall": 0.7419354838709677,
+     "f1": 0.5679012345679013,
+     "support": 93,
+     "correct": 69,
+     "wrong": 6,
+     "missing": 18,
+     "extra": 75
+    },
+    "platforms": {
+     "precision": 0.4732824427480916,
+     "recall": 0.7560975609756098,
+     "f1": 0.5821596244131456,
+     "support": 82,
+     "correct": 62,
+     "wrong": 7,
+     "missing": 13,
+     "extra": 62
+    },
+    "has_multiplayer": {
+     "precision": 0.48936170212765956,
+     "recall": 0.3150684931506849,
+     "f1": 0.3833333333333333,
+     "support": 73,
+     "correct": 23,
+     "wrong": 0,
+     "missing": 50,
+     "extra": 24
+    },
+    "available_on_steam": {
+     "precision": 1.0,
+     "recall": 0.21212121212121213,
+     "f1": 0.35,
+     "support": 33,
+     "correct": 7,
+     "wrong": 0,
+     "missing": 26,
+     "extra": 0
+    },
+    "has_linux_release": {
+     "precision": 1.0,
+     "recall": 0.16666666666666666,
+     "f1": 0.2857142857142857,
+     "support": 30,
+     "correct": 5,
+     "wrong": 0,
+     "missing": 25,
+     "extra": 0
+    },
+    "has_mac_release": {
+     "precision": 1.0,
+     "recall": 0.17857142857142858,
+     "f1": 0.30303030303030304,
+     "support": 28,
+     "correct": 5,
+     "wrong": 0,
+     "missing": 23,
+     "extra": 0
+    },
+    "specifier": {
+     "precision": 0.07142857142857142,
+     "recall": 0.16666666666666666,
+     "f1": 0.1,
+     "support": 18,
+     "correct": 3,
+     "wrong": 6,
+     "missing": 9,
+     "extra": 33
+    },
+    "requested_attribute": {
+     "precision": 0.0,
+     "recall": 0.0,
+     "f1": 0.0,
+     "support": 6,
+     "correct": 0,
+     "wrong": 0,
+     "missing": 6,
+     "extra": 0
+    }
+   },
+   "schema_errors": {
+    "platforms: enum": 29,
+    "genres: enum": 17,
+    "player_perspective: enum": 9,
+    "esrb: enum": 5,
+    "rating: enum": 4
+   },
+   "by_game": {
+    "seen": {
+     "n": 231,
+     "exact_match": 0.004329004329004329,
+     "exact_match_ignoring_intent": 0.05627705627705628,
+     "field_f1": 0.4557665585919407,
+     "field_precision": 0.45724907063197023,
+     "field_recall": 0.45429362880886426,
+     "schema_compliance": 0.8095238095238095,
+     "json_valid": 1.0,
+     "json_strict": 1.0,
+     "intent_accuracy": 0.1471861471861472,
+     "ci95": {
+      "exact_match": [
+       0.0,
+       0.012987012987012988
+      ],
+      "exact_match_ignoring_intent": [
+       0.030303030303030304,
+       0.08658008658008658
+      ],
+      "field_f1": [
+       0.4311152764761012,
+       0.4826357969723954
+      ],
+      "field_precision": [
+       0.4318181818181818,
+       0.48646209386281586
+      ],
+      "field_recall": [
+       0.4289772727272727,
+       0.47952684258416745
+      ],
+      "schema_compliance": [
+       0.7619047619047619,
+       0.8614718614718615
+      ],
+      "json_valid": [
+       1.0,
+       1.0
+      ],
+      "json_strict": [
+       1.0,
+       1.0
+      ],
+      "intent_accuracy": [
+       0.1038961038961039,
+       0.19480519480519481
+      ]
+     }
+    },
+    "unseen": {
+     "n": 69,
+     "exact_match": 0.0,
+     "exact_match_ignoring_intent": 0.0,
+     "field_f1": 0.48500651890482405,
+     "field_precision": 0.4626865671641791,
+     "field_recall": 0.5095890410958904,
+     "schema_compliance": 0.782608695652174,
+     "json_valid": 1.0,
+     "json_strict": 1.0,
+     "intent_accuracy": 0.08695652173913043,
+     "ci95": {
+      "exact_match": [
+       0.0,
+       0.0
+      ],
+      "exact_match_ignoring_intent": [
+       0.0,
+       0.0
+      ],
+      "field_f1": [
+       0.44357976653696496,
+       0.5298701298701299
+      ],
+      "field_precision": [
+       0.4190231362467866,
+       0.5095890410958904
+      ],
+      "field_recall": [
+       0.4671916010498688,
+       0.5555555555555556
+      ],
+      "schema_compliance": [
+       0.6956521739130435,
+       0.8695652173913043
+      ],
+      "json_valid": [
+       1.0,
+       1.0
+      ],
+      "json_strict": [
+       1.0,
+       1.0
+      ],
+      "intent_accuracy": [
+       0.028985507246376812,
+       0.15942028985507245
+      ]
+     }
+    }
+   },
+   "latency": {
+    "hardware": "Intel(R) Xeon(R) Processor @ 2.30GHz, 4 threads",
+    "dtype": "bfloat16",
+    "n": 30,
+    "p50_seconds": 2.3695987759999753,
+    "p95_seconds": 4.78384629380009,
+    "mean_prompt_tokens": 678.2,
+    "mean_output_tokens": 35.93333333333333,
+    "output_tokens_per_second": 13.463079533414287
+   }
+  },
+  "lora": {
+   "label": "Fine-tuned (LoRA)",
+   "n": 300,
+   "exact_match": 0.8433333333333334,
+   "exact_match_ignoring_intent": 0.8633333333333333,
+   "field_f1": 0.9657557938429608,
+   "field_precision": 0.9674289674289674,
+   "field_recall": 0.9640883977900553,
+   "schema_compliance": 0.9866666666666667,
+   "json_valid": 1.0,
+   "json_strict": 1.0,
+   "intent_accuracy": 0.96,
+   "ci95": {
+    "exact_match": [
+     0.8033333333333333,
+     0.8833333333333333
+    ],
+    "exact_match_ignoring_intent": [
+     0.8266666666666667,
+     0.9033333333333333
+    ],
+    "field_f1": [
+     0.9559486645855012,
+     0.9755102040816328
+    ],
+    "field_precision": [
+     0.9573883161512028,
+     0.9773039889958735
+    ],
+    "field_recall": [
+     0.9536332179930795,
+     0.9739252995066948
+    ],
+    "schema_compliance": [
+     0.9733333333333334,
+     0.9966666666666667
+    ],
+    "json_valid": [
+     1.0,
+     1.0
+    ],
+    "json_strict": [
+     1.0,
+     1.0
+    ],
+    "intent_accuracy": [
+     0.9366666666666666,
+     0.98
+    ]
+   },
+   "per_field": {
+    "intent": {
+     "precision": 0.96,
+     "recall": 0.96,
+     "f1": 0.96,
+     "support": 300,
+     "correct": 288,
+     "wrong": 12,
+     "missing": 0,
+     "extra": 0
+    },
+    "name": {
+     "precision": 1.0,
+     "recall": 0.9919354838709677,
+     "f1": 0.9959514170040485,
+     "support": 248,
+     "correct": 246,
+     "wrong": 0,
+     "missing": 2,
+     "extra": 0
+    },
+    "developer": {
+     "precision": 0.9871794871794872,
+     "recall": 0.9625,
+     "f1": 0.9746835443037976,
+     "support": 80,
+     "correct": 77,
+     "wrong": 0,
+     "missing": 3,
+     "extra": 1
+    },
+    "release_year": {
+     "precision": 0.9878048780487805,
+     "recall": 0.9642857142857143,
+     "f1": 0.9759036144578312,
+     "support": 84,
+     "correct": 81,
+     "wrong": 0,
+     "missing": 3,
+     "extra": 1
+    },
+    "exp_release_date": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 6,
+     "correct": 6,
+     "wrong": 0,
+     "missing": 0,
+     "extra": 0
+    },
+    "esrb": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 49,
+     "correct": 49,
+     "wrong": 0,
+     "missing": 0,
+     "extra": 0
+    },
+    "rating": {
+     "precision": 0.9013157894736842,
+     "recall": 0.9072847682119205,
+     "f1": 0.9042904290429044,
+     "support": 151,
+     "correct": 137,
+     "wrong": 12,
+     "missing": 2,
+     "extra": 3
+    },
+    "genres": {
+     "precision": 0.9464285714285714,
+     "recall": 0.9520958083832335,
+     "f1": 0.9492537313432836,
+     "support": 167,
+     "correct": 159,
+     "wrong": 8,
+     "missing": 0,
+     "extra": 1
+    },
+    "player_perspective": {
+     "precision": 0.989247311827957,
+     "recall": 0.989247311827957,
+     "f1": 0.989247311827957,
+     "support": 93,
+     "correct": 92,
+     "wrong": 0,
+     "missing": 1,
+     "extra": 1
+    },
+    "platforms": {
+     "precision": 0.9876543209876543,
+     "recall": 0.975609756097561,
+     "f1": 0.9815950920245398,
+     "support": 82,
+     "correct": 80,
+     "wrong": 0,
+     "missing": 2,
+     "extra": 1
+    },
+    "has_multiplayer": {
+     "precision": 0.9863013698630136,
+     "recall": 0.9863013698630136,
+     "f1": 0.9863013698630136,
+     "support": 73,
+     "correct": 72,
+     "wrong": 0,
+     "missing": 1,
+     "extra": 1
+    },
+    "available_on_steam": {
+     "precision": 0.9375,
+     "recall": 0.9090909090909091,
+     "f1": 0.923076923076923,
+     "support": 33,
+     "correct": 30,
+     "wrong": 1,
+     "missing": 2,
+     "extra": 1
+    },
+    "has_linux_release": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 30,
+     "correct": 30,
+     "wrong": 0,
+     "missing": 0,
+     "extra": 0
+    },
+    "has_mac_release": {
+     "precision": 1.0,
+     "recall": 1.0,
+     "f1": 1.0,
+     "support": 28,
+     "correct": 28,
+     "wrong": 0,
+     "missing": 0,
+     "extra": 0
+    },
+    "specifier": {
+     "precision": 0.8181818181818182,
+     "recall": 1.0,
+     "f1": 0.9,
+     "support": 18,
+     "correct": 18,
+     "wrong": 0,
+     "missing": 0,
+     "extra": 4
+    },
+    "requested_attribute": {
+     "precision": 1.0,
+     "recall": 0.5,
+     "f1": 0.6666666666666666,
+     "support": 6,
+     "correct": 3,
+     "wrong": 0,
+     "missing": 3,
+     "extra": 0
+    }
+   },
+   "schema_errors": {
+    "genres: enum": 3,
+    "platforms: enum": 1
+   },
+   "by_game": {
+    "seen": {
+     "n": 231,
+     "exact_match": 0.8354978354978355,
+     "exact_match_ignoring_intent": 0.8484848484848485,
+     "field_f1": 0.9616273693943597,
+     "field_precision": 0.9629629629629629,
+     "field_recall": 0.9602954755309326,
+     "schema_compliance": 0.987012987012987,
+     "json_valid": 1.0,
+     "json_strict": 1.0,
+     "intent_accuracy": 0.961038961038961,
+     "ci95": {
+      "exact_match": [
+       0.7878787878787878,
+       0.8831168831168831
+      ],
+      "exact_match_ignoring_intent": [
+       0.8008658008658008,
+       0.8961038961038961
+      ],
+      "field_f1": [
+       0.9480209823557463,
+       0.9735307312696276
+      ],
+      "field_precision": [
+       0.9492337164750958,
+       0.9754545454545455
+      ],
+      "field_recall": [
+       0.946911196911197,
+       0.9727443609022557
+      ],
+      "schema_compliance": [
+       0.9696969696969697,
+       1.0
+      ],
+      "json_valid": [
+       1.0,
+       1.0
+      ],
+      "json_strict": [
+       1.0,
+       1.0
+      ],
+      "intent_accuracy": [
+       0.935064935064935,
+       0.9826839826839827
+      ]
+     }
+    },
+    "unseen": {
+     "n": 69,
+     "exact_match": 0.8695652173913043,
+     "exact_match_ignoring_intent": 0.9130434782608695,
+     "field_f1": 0.978021978021978,
+     "field_precision": 0.9807162534435262,
+     "field_recall": 0.9753424657534246,
+     "schema_compliance": 0.9855072463768116,
+     "json_valid": 1.0,
+     "json_strict": 1.0,
+     "intent_accuracy": 0.9565217391304348,
+     "ci95": {
+      "exact_match": [
+       0.7971014492753623,
+       0.9420289855072463
+      ],
+      "exact_match_ignoring_intent": [
+       0.8405797101449275,
+       0.9710144927536232
+      ],
+      "field_f1": [
+       0.9624664879356568,
+       0.9908015768725361
+      ],
+      "field_precision": [
+       0.9641791044776119,
+       0.994579945799458
+      ],
+      "field_recall": [
+       0.9590163934426229,
+       0.9892183288409704
+      ],
+      "schema_compliance": [
+       0.9565217391304348,
+       1.0
+      ],
+      "json_valid": [
+       1.0,
+       1.0
+      ],
+      "json_strict": [
+       1.0,
+       1.0
+      ],
+      "intent_accuracy": [
+       0.8985507246376812,
+       1.0
+      ]
+     }
+    }
+   },
+   "latency": {
+    "hardware": "Intel(R) Xeon(R) Processor @ 2.30GHz, 4 threads",
+    "dtype": "bfloat16",
+    "n": 30,
+    "p50_seconds": 1.8041925439999886,
+    "p95_seconds": 3.131974173399999,
+    "mean_prompt_tokens": 360.2,
+    "mean_output_tokens": 35.2,
+    "output_tokens_per_second": 18.211845186395202
+   }
+  }
+ }
+}
